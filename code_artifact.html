@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هريره للعطور والهدايا | وجهتك الأولى للعطور الفاخرة والهدايا في الخرج</title>
+    
+    <!-- تحميل مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- تحميل خطوط عربية فاخرة: Amiri للعناوين و Tajawal للنصوص -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- إعدادات Tailwind المخصصة للألوان والخطوط -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        royal: {
+                            black: '#0D0C0A',
+                            dark: '#161411',
+                            card: '#1E1B17',
+                            gold: '#C6A355',
+                            goldLight: '#E2C67E',
+                            goldDark: '#9A7B36',
+                            cream: '#F8F5EE',
+                            sand: '#EAE2D3',
+                        }
+                    },
+                    backgroundImage: {
+                        'gold-gradient': 'linear-gradient(135deg, #9A7B36 0%, #C6A355 50%, #E2C67E 100%)',
+                        'dark-gradient': 'radial-gradient(circle at top right, #26211A 0%, #0D0C0A 70%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تخصيص شريط التمرير */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0D0C0A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #9A7B36;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C6A355;
+        }
+
+        /* تأثيرات بصرية فاخرة */
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #E2C67E 0%, #C6A355 50%, #9A7B36 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-nav {
+            background: rgba(13, 12, 10, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .perfume-card {
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .perfume-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -10px rgba(198, 163, 85, 0.18);
+            border-color: rgba(198, 163, 85, 0.5);
+        }
+
+        /* حركة نبض خفيفة للشارات */
+        @keyframes subtleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: subtleFloat 5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-royal-black text-royal-cream font-sans antialiased selection:bg-royal-gold selection:text-royal-black overflow-x-hidden">
+
+    <!-- شريط إعلاني علوي -->
+    <div class="bg-gold-gradient text-royal-black text-xs sm:text-sm font-bold py-2 px-4 text-center tracking-wide">
+        <span>✨ توصيل سريع داخل محافظة الخرج خلال ساعتين | استخدم كود الخصم </span>
+        <button onclick="copyPromoCode()" class="underline decoration-2 underline-offset-4 px-1.5 py-0.5 bg-royal-black/15 rounded hover:bg-royal-black/25 transition cursor-pointer" title="انقر لنسخ الكود">KHARJ15</button>
+        <span> لخصم 15% على طلبك الأول!</span>
+    </div>
+
+    <!-- شريط التنقل العلوي الثابت (Sticky Navbar) -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-royal-gold/20 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-4">
+                
+                <!-- الشعار وهوية المتجر -->
+                <a href="#home" class="flex items-center gap-3 group shrink-0">
+                    <!-- أيقونة زجاجة عطر فاخرة SVG -->
+                    <div class="w-11 h-11 rounded-xl bg-royal-card border border-royal-gold/40 flex items-center justify-center group-hover:border-royal-gold transition shadow-lg shadow-royal-gold/10">
+                        <svg class="w-7 h-7 text-royal-gold" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="24" y="6" width="16" height="8" rx="2" stroke="currentColor" stroke-width="3"/>
+                            <path d="M27 14H37V20H27V14Z" fill="currentColor"/>
+                            <path d="M16 26C16 22.6863 18.6863 20 22 20H42C45.3137 20 48 22.6863 48 26V50C48 54.4183 44.4183 58 40 58H24C19.5817 58 16 54.4183 16 50V26Z" stroke="currentColor" stroke-width="3"/>
+                            <path d="M23 34H41V46H23V34Z" stroke="currentColor" stroke-width="2" stroke-opacity="0.7"/>
+                            <circle cx="32" cy="40" r="2.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl sm:text-2xl font-bold gold-text-gradient block leading-none">هريره</span>
+                        <span class="text-[11px] sm:text-xs text-royal-sand/80 tracking-wider">للعطور والهدايا الفاخرة</span>
+                    </div>
+                </a>
+
+                <!-- روابط التنقل لسطح المكتب -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+                    <a href="#home" class="text-royal-cream hover:text-royal-gold transition">الرئيسية</a>
+                    <a href="#catalog" onclick="filterProducts('oriental')" class="text-royal-cream hover:text-royal-gold transition">العطور الشرقية</a>
+                    <a href="#catalog" onclick="filterProducts('french')" class="text-royal-cream hover:text-royal-gold transition">العطور الفرنسية</a>
+                    <a href="#gift-builder" class="text-royal-gold font-bold hover:text-royal-goldLight transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-gift text-xs"></i> صمّم هديتك
+                    </a>
+                    <a href="#offers" class="text-royal-cream hover:text-royal-gold transition">العروض</a>
+                    <a href="#contact" class="text-royal-cream hover:text-royal-gold transition">فرعنا بالخرج</a>
+                </nav>
+
+                <!-- شريط البحث الفوري + السلة + زر القائمة للجوال -->
+                <div class="flex items-center gap-2 sm:gap-3 flex-1 lg:flex-initial justify-end max-w-xs sm:max-w-sm">
+                    <!-- حقل البحث الفوري -->
+                    <div class="relative w-full sm:w-56">
+                        <input 
+                            type="text" 
+                            id="searchInput"
+                            oninput="handleSearch(this.value)"
+                            placeholder="ابحث عن عطر، عود، هدية..." 
+                            class="w-full bg-royal-card/90 border border-royal-gold/25 rounded-xl py-2 pr-9 pl-3 text-xs sm:text-sm text-royal-cream placeholder-royal-sand/40 focus:outline-none focus:border-royal-gold transition"
+                        >
+                        <i class="fa-solid fa-magnifying-glass absolute right-3 top-1/2 -translate-y-1/2 text-royal-gold/70 text-xs"></i>
+                    </div>
+
+                    <!-- زر سلة التسوق -->
+                    <button 
+                        onclick="toggleCart(true)" 
+                        aria-label="سلة التسوق"
+                        class="relative p-2.5 sm:p-3 rounded-xl bg-royal-card border border-royal-gold/30 hover:border-royal-gold text-royal-gold transition shrink-0 cursor-pointer"
+                    >
+                        <i class="fa-solid fa-bag-shopping text-base sm:text-lg"></i>
+                        <span id="cartBadge" class="absolute -top-1.5 -left-1.5 bg-gold-gradient text-royal-black text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+                    </button>
+
+                    <!-- زر القائمة للجوال -->
+                    <button 
+                        onclick="toggleMobileMenu()" 
+                        aria-label="القائمة"
+                        class="lg:hidden p-2.5 rounded-xl bg-royal-card border border-royal-gold/25 text-royal-cream hover:text-royal-gold transition"
+                    >
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- قائمة الجوال المنسدلة -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-royal-dark border-t border-royal-gold/20 px-4 py-4 space-y-3">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-royal-card text-royal-cream">الرئيسية</a>
+            <a href="#catalog" onclick="filterProducts('oriental'); toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-royal-card text-royal-cream">العطور الشرقية</a>
+            <a href="#catalog" onclick="filterProducts('french'); toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-royal-card text-royal-cream">العطور الفرنسية</a>
+            <a href="#gift-builder" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg bg-royal-gold/10 text-royal-gold font-bold">🎁 صمّم باقة هديتك</a>
+            <a href="#offers" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-royal-card text-royal-cream">العروض الخاصة</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg hover:bg-royal-card text-royal-cream">موقعنا في الخرج وتواصل معنا</a>
+        </div>
+    </header>
+
+    <!-- القسم الافتتاحي (Hero Section) -->
+    <section id="home" class="relative bg-dark-gradient pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden border-b border-royal-gold/15">
+        <!-- زخارف خلفية ناعمة -->
+        <div class="absolute top-10 left-10 w-72 h-72 bg-royal-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-10 w-96 h-96 bg-royal-goldDark/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                
+                <!-- النص التسويقي -->
+                <div class="lg:col-span-7 text-center lg:text-right space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royal-gold/10 border border-royal-gold/30 text-royal-goldLight text-xs sm:text-sm font-medium">
+                        <i class="fa-solid fa-crown text-royal-gold"></i>
+                        <span>تشكيلة الموسم الملكية • فرع الخرج (مجمع القصر)</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-royal-cream">
+                        نفحاتٌ تأسر الحواس، <br>
+                        <span class="gold-text-gradient">وهدايا تليق بمن تحب</span>
+                    </h1>
+
+                    <p class="text-royal-sand/80 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        في <strong class="text-royal-goldLight">هريره للعطور والهدايا</strong> بالخرج، ننتقي لك أفخم العطور الشرقية والفرنسية وأجود أنواع العود الكمبودي والمروكي، مع خدمة تنسيق وتغليف الهدايا الفاخرة لكل مناسباتك السعيدة.
+                    </p>
+
+                    <!-- أزرار الدعوة لاتخاذ إجراء -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#catalog" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gold-gradient text-royal-black font-extrabold text-base shadow-lg shadow-royal-gold/25 hover:opacity-95 transition flex items-center justify-center gap-2">
+                            <span>تصفح مجموعة العطور</span>
+                            <i class="fa-solid fa-arrow-left text-sm"></i>
+                        </a>
+                        <a href="#gift-builder" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-royal-card border border-royal-gold/40 text-royal-goldLight font-bold text-base hover:bg-royal-gold/10 transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <span>صمّم باقة هديتك الآن</span>
+                        </a>
+                    </div>
+
+                    <!-- شارات الثقة والإحصائيات -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-royal-gold/15 max-w-xl mx-auto lg:mx-0">
+                        <div class="text-center lg:text-right">
+                            <div class="text-royal-gold text-lg sm:text-xl font-extrabold flex items-center justify-center lg:justify-start gap-1.5">
+                                <i class="fa-solid fa-truck-fast text-base"></i>
+                                <span>ساعتين</span>
+                            </div>
+                            <p class="text-xs text-royal-sand/70 mt-1">توصيل سريع داخل الخرج</p>
+                        </div>
+                        <div class="text-center lg:text-right">
+                            <div class="text-royal-gold text-lg sm:text-xl font-extrabold flex items-center justify-center lg:justify-start gap-1.5">
+                                <i class="fa-solid fa-certificate text-base"></i>
+                                <span>100%</span>
+                            </div>
+                            <p class="text-xs text-royal-sand/70 mt-1">عطور وزيوت أصلية مضمونة</p>
+                        </div>
+                        <div class="text-center lg:text-right">
+                            <div class="text-royal-gold text-lg sm:text-xl font-extrabold flex items-center justify-center lg:justify-start gap-1.5">
+                                <i class="fa-solid fa-gift text-base"></i>
+                                <span>تغليف ملكي</span>
+                            </div>
+                            <p class="text-xs text-royal-sand/70 mt-1">تنسيق هدايا مع كرت إهداء</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة العرض البصري الفاخرة -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md rounded-3xl bg-gradient-to-b from-royal-card to-royal-black border border-royal-gold/35 p-6 sm:p-8 shadow-2xl animate-float">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="px-3 py-1 rounded-full bg-royal-gold/15 text-royal-gold text-xs font-bold">الأكثر مبيعاً في الخرج</span>
+                            <span class="text-royal-goldLight text-sm font-bold"><i class="fa-solid fa-star text-royal-gold"></i> 4.9</span>
+                        </div>
+
+                        <!-- رسم SVG فني لزجاجة عطر ملكية -->
+                        <div class="my-4 flex justify-center items-center py-6 rounded-2xl bg-royal-black/60 border border-royal-gold/15 relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-royal-gold/10 via-transparent to-royal-goldLight/10"></div>
+                            <svg class="w-44 h-44 drop-shadow-[0_10px_25px_rgba(198,163,85,0.35)]" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- غطاء ذهبي فاخر -->
+                                <rect x="80" y="18" width="40" height="24" rx="4" fill="url(#goldGrad1)"/>
+                                <rect x="86" y="42" width="28" height="10" fill="#9A7B36"/>
+                                <!-- جسم الزجاجة الكريستالي -->
+                                <rect x="52" y="52" width="96" height="122" rx="18" fill="url(#bottleGrad)" stroke="#C6A355" stroke-width="3"/>
+                                <!-- إطار داخلي ذهبي -->
+                                <rect x="66" y="70" width="68" height="86" rx="8" fill="#0D0C0A" stroke="#E2C67E" stroke-width="1.5"/>
+                                <!-- نصوص الشعار داخل الزجاجة -->
+                                <text x="100" y="106" text-anchor="middle" fill="#E2C67E" font-family="Amiri, serif" font-size="22" font-weight="bold">هريره</text>
+                                <text x="100" y="126" text-anchor="middle" fill="#C6A355" font-family="Tajawal, sans-serif" font-size="9" letter-spacing="2">ROYAL OUD</text>
+                                <line x1="78" y1="136" x2="122" y2="136" stroke="#C6A355" stroke-width="1" stroke-opacity="0.6"/>
+                                <text x="100" y="148" text-anchor="middle" fill="#EAE2D3" font-family="Tajawal, sans-serif" font-size="8">100 ML • EXTRAIT</text>
+                                <defs>
+                                    <linearGradient id="goldGrad1" x1="80" y1="18" x2="120" y2="42" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#E2C67E"/>
+                                        <stop offset="0.5" stop-color="#C6A355"/>
+                                        <stop offset="1" stop-color="#9A7B36"/>
+                                    </linearGradient>
+                                    <linearGradient id="bottleGrad" x1="52" y1="52" x2="148" y2="174" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#2A241B"/>
+                                        <stop offset="1" stop-color="#12100D"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+
+                        <div class="text-center space-y-2">
+                            <h2 class="font-serif text-2xl font-bold text-royal-cream">عود القصر الملكي - إكستريت</h2>
+                            <p class="text-xs text-royal-sand/75">دهن عود كمبودي معتّق • زعفران إيراني • عنبر دافئ</p>
+                            <div class="flex items-center justify-between pt-4 border-t border-royal-gold/15">
+                                <div class="text-right">
+                                    <span class="text-xs text-royal-sand/50 line-through block">340 ر.س</span>
+                                    <span class="text-xl font-extrabold text-royal-gold">265 ر.س</span>
+                                </div>
+                                <button onclick="addToCart(1)" class="px-5 py-2.5 rounded-xl bg-gold-gradient text-royal-black font-bold text-sm hover:opacity-90 transition cursor-pointer flex items-center gap-2">
+                                    <i class="fa-solid fa-cart-plus"></i>
+                                    <span>أضف للسلة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات والتصنيفات التفاعلية -->
+    <section id="catalog" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- عنوان القسم -->
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+            <span class="text-royal-gold text-xs sm:text-sm font-bold tracking-widest uppercase">تشكيلتنا المختارة بعناية</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-royal-cream">اكتشف عالم العطور والعود والهدايا</h2>
+            <p class="text-royal-sand/70 text-sm sm:text-base">تصفح أحدث الإصدارات العطرية الشرقية والفرنسية وباقات الهدايا الجاهزة للتوصيل الفوري في الخرج</p>
+        </div>
+
+        <!-- أزرار التصفية (Filter Tabs) -->
+        <div id="filterTabs" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+            <button onclick="filterProducts('all')" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-bold bg-gold-gradient text-royal-black shadow transition cursor-pointer">
+                الكل (9)
+            </button>
+            <button onclick="filterProducts('men')" data-filter="men" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-royal-card text-royal-cream border border-royal-gold/25 hover:border-royal-gold transition cursor-pointer">
+                عطور رجالية
+            </button>
+            <button onclick="filterProducts('women')" data-filter="women" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-royal-card text-royal-cream border border-royal-gold/25 hover:border-royal-gold transition cursor-pointer">
+                عطور نسائية
+            </button>
+            <button onclick="filterProducts('oriental')" data-filter="oriental" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-royal-card text-royal-cream border border-royal-gold/25 hover:border-royal-gold transition cursor-pointer">
+                عود وبخور
+            </button>
+            <button onclick="filterProducts('gifts')" data-filter="gifts" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-royal-card text-royal-cream border border-royal-gold/25 hover:border-royal-gold transition cursor-pointer">
+                باقات هدايا
+            </button>
+        </div>
+
+        <!-- شبكة عرض المنتجات -->
+        <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            <!-- يتم توليد البطاقات ديناميكياً عبر JavaScript -->
+        </div>
+
+        <!-- رسالة في حال عدم وجود نتائج بحث -->
+        <div id="noResults" class="hidden text-center py-12 bg-royal-card/50 rounded-2xl border border-royal-gold/20">
+            <i class="fa-solid fa-magnifying-glass text-3xl text-royal-gold/50 mb-3"></i>
+            <p class="text-lg font-bold text-royal-cream">لم نجد منتجات مطابقة لبحثك</p>
+            <p class="text-sm text-royal-sand/70 mt-1">جرّب البحث بكلمة أخرى مثل "عود" أو "مسك" أو "هدية"</p>
+            <button onclick="resetFilters()" class="mt-4 px-5 py-2 rounded-xl bg-royal-gold/20 text-royal-gold text-sm font-bold hover:bg-royal-gold/30 transition">عرض جميع المنتجات</button>
+        </div>
+    </section>
+
+    <!-- قسم العروض الموسمية -->
+    <section id="offers" class="py-12 bg-royal-dark border-y border-royal-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-gradient-to-r from-royal-card via-[#262018] to-royal-card border border-royal-gold/40 p-6 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-xl">
+                <div class="space-y-3 text-center lg:text-right max-w-2xl">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-royal-gold text-royal-black text-xs font-extrabold">عرض أهالي الخرج الحصري</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-royal-cream">اطلب باقتين واحصل على <span class="text-royal-gold">توصيل مجاني + ربع تولة مسك</span> هدية!</h3>
+                    <p class="text-royal-sand/80 text-sm sm:text-base">يسري العرض على جميع الطلبات عبر الموقع أو عند زيارتكم لفرعنا في مجمع القصر – حي الخزامى.</p>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+                    <div class="px-5 py-3 rounded-xl bg-royal-black border border-dashed border-royal-gold text-center">
+                        <span class="text-[11px] text-royal-sand/60 block">كود الخصم الإضافي 15%</span>
+                        <span class="font-mono text-lg font-extrabold text-royal-gold tracking-widest">KHARJ15</span>
+                    </div>
+                    <button onclick="copyPromoCode()" class="px-6 py-4 rounded-xl bg-gold-gradient text-royal-black font-extrabold text-sm hover:opacity-95 transition cursor-pointer">
+                        نسخ الكود الآن
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- أداة تفاعلية: صمّم باقة هديتك (Custom Gift Box Builder) -->
+    <section id="gift-builder" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+            <span class="text-royal-gold text-xs sm:text-sm font-bold tracking-widest">خدمة الإهداء الملكي</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-royal-cream">صمّم باقة هديتك على ذوقك</h2>
+            <p class="text-royal-sand/75 text-sm sm:text-base">اختر الصندوق الفاخر، أضف العطر والعود المفضل، واكتب عبارة الإهداء وسنقوم بتغليفها وتوصيلها لمن تحب في الخرج</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-royal-card border border-royal-gold/30 rounded-3xl p-6 sm:p-10 shadow-2xl">
+            
+            <!-- خيارات التخصيص (7 أعمدة) -->
+            <div class="lg:col-span-7 space-y-6">
+                
+                <!-- الخطوة 1: نوع الصندوق -->
+                <div>
+                    <label class="block text-sm font-bold text-royal-goldLight mb-3">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-royal-gold text-royal-black text-xs font-extrabold ml-2">1</span>
+                        اختر تصميم صندوق الهدية
+                    </label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="cursor-pointer">
+                            <input type="radio" name="boxType" value="صندوق مخملي أسود ملكي" data-price="45" checked onchange="updateGiftBuilder()" class="peer sr-only">
+                            <div class="p-4 rounded-2xl bg-royal-black/70 border-2 border-royal-gold/20 peer-checked:border-royal-gold peer-checked:bg-royal-gold/10 transition flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-neutral-900 border border-royal-gold/50 flex items-center justify-center text-royal-gold">
+                                        <i class="fa-solid fa-box-open"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-sm text-royal-cream">مخملي أسود ملكي</p>
+                                        <p class="text-xs text-royal-sand/60">شريط ذهبي + كرت إهداء</p>
+                                    </div>
+                                </div>
+                                <span class="text-sm font-extrabold text-royal-gold">45 ر.س</span>
+                            </div>
+                        </label>
+
+                        <label class="cursor-pointer">
+                            <input type="radio" name="boxType" value="صندوق خشبي تراثي محفور" data-price="75" onchange="updateGiftBuilder()" class="peer sr-only">
+                            <div class="p-4 rounded-2xl bg-royal-black/70 border-2 border-royal-gold/20 peer-checked:border-royal-gold peer-checked:bg-royal-gold/10 transition flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-amber-950 border border-royal-gold/50 flex items-center justify-center text-royal-goldLight">
+                                        <i class="fa-solid fa-treasure-chest fa-box"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-sm text-royal-cream">خشبي فاخر محفور</p>
+                                        <p class="text-xs text-royal-sand/60">خشب طبيعي + تنسيق ورد</p>
+                                    </div>
+                                </div>
+                                <span class="text-sm font-extrabold text-royal-gold">75 ر.س</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- الخطوة 2: اختيار العطر الرئيسي -->
+                <div>
+                    <label for="giftPerfumeSelect" class="block text-sm font-bold text-royal-goldLight mb-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-royal-gold text-royal-black text-xs font-extrabold ml-2">2</span>
+                        اختر العطر الرئيسي داخل الباقة
+                    </label>
+                    <select id="giftPerfumeSelect" onchange="updateGiftBuilder()" class="w-full bg-royal-black border border-royal-gold/30 rounded-xl p-3.5 text-sm text-royal-cream focus:outline-none focus:border-royal-gold">
+                        <option value="عود القصر الملكي (100 مل)" data-price="265">عود القصر الملكي (100 مل) — 265 ر.س</option>
+                        <option value="ليالي الخزامى النسائي (100 مل)" data-price="220">ليالي الخزامى النسائي (100 مل) — 220 ر.س</option>
+                        <option value="سُموّ الشرق الرجالي (100 مل)" data-price="240">سُموّ الشرق الرجالي (100 مل) — 240 ر.س</option>
+                        <option value="نوار باريس الفاخر (100 مل)" data-price="285">نوار باريس الفاخر (100 مل) — 285 ر.س</option>
+                    </select>
+                </div>
+
+                <!-- الخطوة 3: إضافة إضافية (عود / مسك) -->
+                <div>
+                    <label for="giftAddonSelect" class="block text-sm font-bold text-royal-goldLight mb-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-royal-gold text-royal-black text-xs font-extrabold ml-2">3</span>
+                        أضف لمسة إضافية (اختياري)
+                    </label>
+                    <select id="giftAddonSelect" onchange="updateGiftBuilder()" class="w-full bg-royal-black border border-royal-gold/30 rounded-xl p-3.5 text-sm text-royal-cream focus:outline-none focus:border-royal-gold">
+                        <option value="أوقية عود مروكي محسن فاخر" data-price="95">أوقية عود مروكي محسن فاخر — 95 ر.س</option>
+                        <option value="ربع تولة مسك الطهارة الملكي" data-price="55">ربع تولة مسك الطهارة الملكي — 55 ر.س</option>
+                        <option value="مبخرة سيراميك ذهبية أنيقة" data-price="65">مبخرة سيراميك ذهبية أنيقة — 65 ر.س</option>
+                        <option value="بدون إضافة إضافية" data-price="0">بدون إضافة — 0 ر.س</option>
+                    </select>
+                </div>
+
+                <!-- الخطوة 4: عبارة الإهداء -->
+                <div>
+                    <label for="giftMessageInput" class="block text-sm font-bold text-royal-goldLight mb-2">
+                        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-royal-gold text-royal-black text-xs font-extrabold ml-2">4</span>
+                        اكتب عبارة الإهداء (تُطبع على كرت فاخر مجاناً)
+                    </label>
+                    <textarea 
+                        id="giftMessageInput" 
+                        rows="2" 
+                        oninput="updateGiftBuilder()"
+                        placeholder="مثال: كل عام وأنت بخير، هدية تليق بمكانتك الغالية..."
+                        class="w-full bg-royal-black border border-royal-gold/30 rounded-xl p-3.5 text-sm text-royal-cream placeholder-royal-sand/40 focus:outline-none focus:border-royal-gold"
+                    ></textarea>
+                </div>
+            </div>
+
+            <!-- معاينة الباقة والسعر الإجمالي (5 أعمدة) -->
+            <div class="lg:col-span-5 bg-royal-black rounded-2xl border border-royal-gold/30 p-6 space-y-5 sticky top-24">
+                <div class="flex items-center justify-between border-b border-royal-gold/15 pb-3">
+                    <h3 class="font-serif text-xl font-bold text-royal-goldLight">ملخص باقة هديتك</h3>
+                    <span class="text-xs px-2.5 py-1 rounded-full bg-royal-gold/15 text-royal-gold">تغليف يدوي فاخر</span>
+                </div>
+
+                <!-- بطاقة معاينة كرت الإهداء -->
+                <div class="p-4 rounded-xl bg-gradient-to-br from-[#221D16] to-[#12100C] border border-royal-gold/30 text-center space-y-2">
+                    <i class="fa-solid fa-envelope-open-text text-royal-gold text-xl"></i>
+                    <p class="text-[11px] text-royal-sand/60">معاينة كرت الإهداء المرفق:</p>
+                    <p id="previewCardText" class="font-serif italic text-base text-royal-cream min-h-[28px]">"هدية خاصة من القلب إلى من يستحق الأجمل"</p>
+                </div>
+
+                <!-- تفاصيل المكونات المختارة -->
+                <ul class="space-y-2.5 text-sm">
+                    <li class="flex justify-between text-royal-sand/85">
+                        <span>الصندوق:</span>
+                        <span id="summaryBox" class="font-bold text-royal-cream">صندوق مخملي أسود ملكي</span>
+                    </li>
+                    <li class="flex justify-between text-royal-sand/85">
+                        <span>العطر:</span>
+                        <span id="summaryPerfume" class="font-bold text-royal-cream">عود القصر الملكي (100 مل)</span>
+                    </li>
+                    <li class="flex justify-between text-royal-sand/85">
+                        <span>الإضافة:</span>
+                        <span id="summaryAddon" class="font-bold text-royal-cream">أوقية عود مروكي محسن فاخر</span>
+                    </li>
+                </ul>
+
+                <div class="pt-4 border-t border-royal-gold/20 flex items-center justify-between">
+                    <span class="text-base font-bold text-royal-sand">الإجمالي للباقة:</span>
+                    <span id="giftTotalPrice" class="text-2xl font-extrabold text-royal-gold">405 ر.س</span>
+                </div>
+
+                <button onclick="addCustomGiftToCart()" class="w-full py-4 rounded-xl bg-gold-gradient text-royal-black font-extrabold text-base shadow-lg shadow-royal-gold/20 hover:opacity-95 transition cursor-pointer flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>أضف الباقة المخصصة للسلة</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم آراء عملائنا في الخرج -->
+    <section class="py-16 bg-royal-dark border-t border-royal-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-royal-gold text-xs font-bold tracking-widest">ثقة عملائنا سر تميزنا</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-royal-cream mt-2">ماذا يقول عملاؤنا في الخرج؟</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-royal-card border border-royal-gold/20 rounded-2xl p-6 space-y-4">
+                    <div class="flex text-royal-gold text-sm gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-royal-sand/85 leading-relaxed">"طلبت باقة هدية من عندهم ووصلتني للبيت في الخرج خلال أقل من ساعتين. التغليف يواجه جداً وريحة عود القصر ثباتها يجنن!"</p>
+                    <div class="flex items-center gap-3 pt-2 border-t border-royal-gold/10">
+                        <div class="w-9 h-9 rounded-full bg-royal-gold/20 text-royal-gold font-bold flex items-center justify-center text-sm">ع</div>
+                        <div>
+                            <p class="text-sm font-bold text-royal-cream">عبدالرحمن الدوسري</p>
+                            <p class="text-xs text-royal-sand/50">حي الخزامى، الخرج</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-royal-card border border-royal-gold/20 rounded-2xl p-6 space-y-4">
+                    <div class="flex text-royal-gold text-sm gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-royal-sand/85 leading-relaxed">"زرت محلهم في مجمع القصر وتعاملهم قمة في الرقي. عطر ليالي الخزامى صار عطري المفضل للمناسبات، أصلية وثابتة."</p>
+                    <div class="flex items-center gap-3 pt-2 border-t border-royal-gold/10">
+                        <div class="w-9 h-9 rounded-full bg-royal-gold/20 text-royal-gold font-bold flex items-center justify-center text-sm">ن</div>
+                        <div>
+                            <p class="text-sm font-bold text-royal-cream">نورة القحطاني</p>
+                            <p class="text-xs text-royal-sand/50">حي النهضة، الخرج</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-royal-card border border-royal-gold/20 rounded-2xl p-6 space-y-4">
+                    <div class="flex text-royal-gold text-sm gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-royal-sand/85 leading-relaxed">"أفضل مكان لتنسيق الهدايا العطرية في الخرج بلا منازع. الأسعار ممتازة مقارنة بالجودة والفخامة."</p>
+                    <div class="flex items-center gap-3 pt-2 border-t border-royal-gold/10">
+                        <div class="w-9 h-9 rounded-full bg-royal-gold/20 text-royal-gold font-bold flex items-center justify-center text-sm">ف</div>
+                        <div>
+                            <p class="text-sm font-bold text-royal-cream">فهد العتيبي</p>
+                            <p class="text-xs text-royal-sand/50">حي الورود، الخرج</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم معلومات الفرع والتواصل (Contact & Location) -->
+    <section id="contact" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-royal-card border border-royal-gold/30 rounded-3xl overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12">
+            
+            <!-- بيانات الفرع الحقيقية -->
+            <div class="lg:col-span-6 p-6 sm:p-10 space-y-6">
+                <div>
+                    <span class="text-royal-gold text-xs font-bold tracking-widest">تشرفنا زيارتكم</span>
+                    <h2 class="font-serif text-3xl font-bold text-royal-cream mt-1">فرع هريره للعطور والهدايا</h2>
+                    <p class="text-royal-sand/75 text-sm mt-2">نسعد باستقبالكم في معرضنا بالخرج لتجربة التشكيلة العطرية الكاملة وتنسيق هداياكم مباشرة.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- العنوان -->
+                    <div class="flex items-start gap-4 p-4 rounded-2xl bg-royal-black/60 border border-royal-gold/15">
+                        <div class="w-10 h-10 rounded-xl bg-royal-gold/15 text-royal-gold flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-location-dot text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-sm text-royal-cream">العنوان</h3>
+                            <p class="text-sm text-royal-sand/80 mt-0.5">مجمع القصر، طريق الملك عبدالله، حي الخزامى، الخرج 16272، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+
+                    <!-- أوقات العمل -->
+                    <div class="flex items-start gap-4 p-4 rounded-2xl bg-royal-black/60 border border-royal-gold/15">
+                        <div class="w-10 h-10 rounded-xl bg-royal-gold/15 text-royal-gold flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-clock text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-sm text-royal-cream">ساعات العمل</h3>
+                            <p class="text-sm text-royal-sand/80 mt-0.5">يومياً من الساعة 4:00 عصراً حتى 11:30 مساءً</p>
+                        </div>
+                    </div>
+
+                    <!-- الهاتف -->
+                    <div class="flex items-start gap-4 p-4 rounded-2xl bg-royal-black/60 border border-royal-gold/15">
+                        <div class="w-10 h-10 rounded-xl bg-royal-gold/15 text-royal-gold flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-phone text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-sm text-royal-cream">رقم التواصل والطلبات</h3>
+                            <p dir="ltr" class="text-base font-extrabold text-royal-gold mt-0.5 text-right">0565934676</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- أزرار التواصل المباشر -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                    <a href="https://wa.me/966565934676?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B7%D9%88%D8%B1%20%D9%88%D9%87%D8%AF%D8%A7%D9%8A%D8%A7%20%D9%87%D8%B1%D9%8A%D8%B1%D9%87" target="_blank" rel="noopener noreferrer" class="py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 transition shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>تواصل عبر واتساب</span>
+                    </a>
+                    <a href="tel:0565934676" class="py-3.5 px-5 rounded-xl bg-royal-black border border-royal-gold/40 hover:bg-royal-gold/10 text-royal-goldLight font-bold text-sm flex items-center justify-center gap-2 transition">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>اتصال مباشر بالفرع</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- بطاقة الخريطة التفاعلية للموقع -->
+            <div class="lg:col-span-6 bg-royal-black/80 p-6 sm:p-10 flex flex-col justify-between border-t lg:border-t-0 lg:border-r border-royal-gold/20 relative">
+                <div class="rounded-2xl overflow-hidden border border-royal-gold/30 h-full min-h-[300px] relative bg-[#151310] flex flex-col items-center justify-center p-6 text-center">
+                    <!-- شبكة طرق توضيحية أنيقة بـ SVG -->
+                    <svg class="absolute inset-0 w-full h-full opacity-20" viewBox="0 0 400 300" fill="none">
+                        <path d="M0 150 H400 M200 0 V300 M50 0 L350 300 M0 250 L400 50" stroke="#C6A355" stroke-width="2" stroke-dasharray="6 6"/>
+                        <circle cx="200" cy="150" r="70" stroke="#C6A355" stroke-width="1.5"/>
+                        <circle cx="200" cy="150" r="120" stroke="#C6A355" stroke-width="1"/>
+                    </svg>
+
+                    <div class="relative z-10 space-y-4 max-w-sm">
+                        <div class="w-16 h-16 rounded-full bg-gold-gradient text-royal-black flex items-center justify-center mx-auto shadow-xl shadow-royal-gold/30">
+                            <i class="fa-solid fa-store text-2xl"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-royal-cream">مجمع القصر – الخرج</h3>
+                        <p class="text-xs sm:text-sm text-royal-sand/80">طريق الملك عبدالله، حي الخزامى، الخرج 16272</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=مجمع+القصر+طريق+الملك+عبدالله+الخزامى+الخرج" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gold-gradient text-royal-black font-extrabold text-sm hover:opacity-95 transition shadow-lg">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span>افتح الموقع في خرائط جوجل</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-[#080706] border-t border-royal-gold/20 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-royal-gold/15">
+                <!-- عن المتجر -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="font-serif text-2xl font-bold gold-text-gradient">هريره للعطور والهدايا</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-royal-sand/70 leading-relaxed">
+                        وجهتك الأولى في محافظة الخرج لاقتناء أفخم العطور الشرقية والفرنسية والعود الطبيعي وتنسيق باقات الهدايا الملكية لجميع المناسبات.
+                    </p>
+                </div>
+
+                <!-- روابط سريعة -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-sm text-royal-goldLight">روابط سريعة</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-royal-sand/75">
+                        <li><a href="#home" class="hover:text-royal-gold transition">الرئيسية</a></li>
+                        <li><a href="#catalog" class="hover:text-royal-gold transition">تشكيلة العطور والعود</a></li>
+                        <li><a href="#gift-builder" class="hover:text-royal-gold transition">صمّم باقة هديتك</a></li>
+                        <li><a href="#contact" class="hover:text-royal-gold transition">موقع المعرض في الخرج</a></li>
+                    </ul>
+                </div>
+
+                <!-- خدمة العملاء -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-sm text-royal-goldLight">خدمة العملاء والتوصيل</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-royal-sand/75">
+                        <li><i class="fa-solid fa-check text-royal-gold ml-1.5"></i> توصيل فوري داخل أحياء الخرج</li>
+                        <li><i class="fa-solid fa-check text-royal-gold ml-1.5"></i> الدفع عند الاستلام أو تحويل بنكي</li>
+                        <li><i class="fa-solid fa-check text-royal-gold ml-1.5"></i> ضمان استبدال واسترجاع مرن</li>
+                        <li dir="ltr" class="text-right font-bold text-royal-gold pt-1">0565934676 <i class="fa-solid fa-phone ml-1.5"></i></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-royal-sand/50">
+                <p>© 2026 هريره للعطور والهدايا - الخرج. جميع الحقوق محفوظة.</p>
+                <p>مجمع القصر • طريق الملك عبدالله • حي الخزامى</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر واتساب عائم سريع -->
+    <a href="https://wa.me/966565934676" target="_blank" rel="noopener noreferrer" aria-label="تواصل واتساب" class="fixed bottom-5 left-5 z-30 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-2xl flex items-center justify-center text-2xl transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- نافذة العرض السريع للمنتج (Quick View Modal) -->
+    <div id="quickViewModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-royal-card border border-royal-gold/40 rounded-3xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl space-y-5">
+            <button onclick="closeQuickView()" class="absolute top-4 left-4 w-9 h-9 rounded-full bg-royal-black text-royal-sand hover:text-royal-gold flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="quickViewContent">
+                <!-- يُملأ ديناميكياً -->
+            </div>
+        </div>
+    </div>
+
+    <!-- سلة التسوق الجانبية التفاعلية (Slide-over Cart Drawer) -->
+    <div id="cartOverlay" onclick="toggleCart(false)" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-xs transition-opacity"></div>
+    <aside id="cartDrawer" class="fixed top-0 left-0 z-50 h-full w-full max-w-md bg-royal-dark border-r border-royal-gold/30 shadow-2xl transform -translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- رأس السلة -->
+        <div class="p-5 border-b border-royal-gold/20 flex items-center justify-between bg-royal-black">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-bag-shopping text-royal-gold text-xl"></i>
+                <h3 class="font-serif text-xl font-bold text-royal-cream">سلة المشتريات</h3>
+            </div>
+            <button onclick="toggleCart(false)" class="w-9 h-9 rounded-xl bg-royal-card text-royal-sand hover:text-royal-gold flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- محتويات السلة -->
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- تُعرض المنتجات المضافة هنا -->
+        </div>
+
+        <!-- ملخص الحساب وإتمام الطلب -->
+        <div class="p-5 bg-royal-black border-t border-royal-gold/25 space-y-4">
+            <!-- حقل كود الخصم -->
+            <div class="flex gap-2">
+                <input type="text" id="promoInput" placeholder="أدخل كود الخصم (KHARJ15)" class="flex-1 bg-royal-card border border-royal-gold/25 rounded-xl px-3.5 py-2.5 text-xs text-royal-cream placeholder-royal-sand/40 focus:outline-none focus:border-royal-gold uppercase">
+                <button onclick="applyPromoCode()" class="px-4 py-2.5 rounded-xl bg-royal-gold/20 hover:bg-royal-gold/30 text-royal-gold font-bold text-xs transition cursor-pointer">تطبيق</button>
+            </div>
+            <p id="promoFeedback" class="text-xs hidden"></p>
+
+            <!-- تفاصيل المبالغ -->
+            <div class="space-y-2 text-xs sm:text-sm border-t border-royal-gold/15 pt-3">
+                <div class="flex justify-between text-royal-sand/80">
+                    <span>المجموع الفرعي:</span>
+                    <span id="cartSubtotal">0 ر.س</span>
+                </div>
+                <div id="discountRow" class="hidden justify-between text-emerald-400 font-bold">
+                    <span>الخصم (15%):</span>
+                    <span id="cartDiscount">- 0 ر.س</span>
+                </div>
+                <div class="flex justify-between text-royal-sand/80">
+                    <span>التوصيل داخل الخرج:</span>
+                    <span id="cartShipping">20 ر.س</span>
+                </div>
+                <div class="flex justify-between text-base font-extrabold text-royal-gold pt-2 border-t border-royal-gold/15">
+                    <span>الإجمالي النهائي:</span>
+                    <span id="cartTotal">0 ر.س</span>
+                </div>
+            </div>
+
+            <!-- زر إتمام الطلب عبر واتساب -->
+            <button onclick="checkoutViaWhatsApp()" class="w-full py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm sm:text-base shadow-lg transition cursor-pointer flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>إتمام الطلب عبر واتساب</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- إشعار Toast منبثق -->
+    <div id="toastNotification" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 bg-royal-card border border-royal-gold text-royal-cream px-5 py-3.5 rounded-2xl shadow-2xl transition-all">
+        <i class="fa-solid fa-circle-check text-royal-gold text-lg"></i>
+        <span id="toastMessage" class="text-sm font-medium">تمت الإضافة للسلة بنجاح</span>
+    </div>
+
+    <!-- كود البرمجة التفاعلي (JavaScript) -->
+    <script>
+        // قاعدة بيانات المنتجات المتكاملة لمتجر هريره للعطور والهدايا
+        const products = [
+            {
+                id: 1,
+                name: "عود القصر الملكي - إكستريت",
+                category: "oriental",
+                categoryLabel: "عود وبخور",
+                price: 265,
+                oldPrice: 340,
+                rating: 4.9,
+                size: "100 مل",
+                badge: "الأكثر مبيعاً",
+                notes: "دهن عود كمبودي معتّق، زعفران إيراني فاخر، عنبر دافئ",
+                description: "توليفة ملكية استثنائية صُممت لعشاق الفخامة والثبات العالي الذي يدوم لأكثر من 24 ساعة.",
+                accentColor: "#C6A355"
+            },
+            {
+                id: 2,
+                name: "ليالي الخزامى أو دو بارفيوم",
+                category: "women",
+                categoryLabel: "عطور نسائية",
+                price: 220,
+                oldPrice: 270,
+                rating: 4.8,
+                size: "100 مل",
+                badge: "إصدار خاص",
+                notes: "ورد طائفي، فانيليا مدغشقر، مسك أبيض ناعم",
+                description: "عطر نسائي ناعم وجذاب يجمع بين أنوثة الورد الطائفي ودفء الفانيليا ليمنحك حضوراً لا يُنسى.",
+                accentColor: "#E2C67E"
+            },
+            {
+                id: 3,
+                name: "سُموّ الشرق الرجالي",
+                category: "men",
+                categoryLabel: "عطور رجالية",
+                price: 240,
+                oldPrice: null,
+                rating: 4.9,
+                size: "100 مل",
+                badge: "رجالي فاخر",
+                notes: "برغموت إيطالي، جلد فاخر، خشب الصندل والهيل",
+                description: "عطر رجالي رسمي يعكس الهيبة والثقة، مثالي للمجالس والمناسبات الرسمية والعمل.",
+                accentColor: "#B38E44"
+            },
+            {
+                id: 4,
+                name: "بوكس الإهداء الملكي المتكامل",
+                category: "gifts",
+                categoryLabel: "باقات هدايا",
+                price: 390,
+                oldPrice: 460,
+                rating: 5.0,
+                size: "طقم 3 قطع",
+                badge: "تغليف مجاني",
+                notes: "عطر 100 مل + أوقية عود مروكي + ربع تولة مسك",
+                description: "صندوق مخملي فاخر جاهز للإهداء الفوري مع كرت إهداء مطبوع وشريط ذهبي أنيق.",
+                accentColor: "#D4AF37"
+            },
+            {
+                id: 5,
+                name: "عود مروكي محسن سوبر ملكي",
+                category: "oriental",
+                categoryLabel: "عود وبخور",
+                price: 185,
+                oldPrice: 220,
+                rating: 4.8,
+                size: "أوقية (28 جرام)",
+                badge: "زبد كثيف",
+                notes: "رائحة بخورية باردة وثابتة بدون أي رائحة احتراق",
+                description: "كسرات عود مروكي منتقاة بعناية لتبخير المنازل والمجالس والمناسبات الخاصة.",
+                accentColor: "#9A7B36"
+            },
+            {
+                id: 6,
+                name: "نوار باريس سيكريت",
+                category: "men",
+                categoryLabel: "عطور رجالية",
+                price: 285,
+                oldPrice: 320,
+                rating: 4.7,
+                size: "100 مل",
+                badge: "فرنسي أصلي",
+                notes: "فلفل وردي، باتشولي، نجيل الهند، عنبر رمادي",
+                description: "عطر فرنسي عصري بلمسة غامضة وجذابة تناسب الأجواء المسائية والسهرات.",
+                accentColor: "#C6A355"
+            },
+            {
+                id: 7,
+                name: "روز دي فيلفيت النسائي",
+                category: "women",
+                categoryLabel: "عطور نسائية",
+                price: 235,
+                oldPrice: null,
+                rating: 4.9,
+                size: "100 مل",
+                badge: "جديد الموسم",
+                notes: "ياسمين، كشمش أسود، أخشاب الأرز البيضاء",
+                description: "تركيبة فرنسية راقية تجمع بين الانتعاش والنعومة المخملية على مدار اليوم.",
+                accentColor: "#E2C67E"
+            },
+            {
+                id: 8,
+                name: "مجموعة مسك النخبة الملكية",
+                category: "oriental",
+                categoryLabel: "عود وبخور",
+                price: 150,
+                oldPrice: 190,
+                rating: 4.8,
+                size: "3 أرباع تولة",
+                badge: "عرض خاص",
+                notes: "مسك الطهارة، مسك الرمان، مسك الختام",
+                description: "ثلاثة أنواع من أجود أنواع المسك الصافي بعبوات كريستالية فاخرة.",
+                accentColor: "#C6A355"
+            },
+            {
+                id: 9,
+                name: "طقم هدية العروسين الفاخر",
+                category: "gifts",
+                categoryLabel: "باقات هدايا",
+                price: 450,
+                oldPrice: 530,
+                rating: 5.0,
+                size: "طقم مزدوج",
+                badge: "للمناسبات",
+                notes: "عطر رجالي + عطر نسائي + مبخرة ذهبية + عود",
+                description: "هدية مثالية للزواج والخطوبة والتهاني، منسقة داخل صندوق خشبي فاخر.",
+                accentColor: "#D4AF37"
+            }
+        ];
+
+        // حالة التطبيق (State)
+        let cart = JSON.parse(localStorage.getItem('hurairah_cart')) || [];
+        let activeCategory = 'all';
+        let searchQuery = '';
+        let discountApplied = false;
+
+        // توليد رسم SVG مخصص لكل زجاجة/منتج
+        function getProductIllustration(product) {
+            if (product.category === 'gifts') {
+                return `
+                <svg class="w-28 h-28 mx-auto drop-shadow-[0_8px_20px_rgba(198,163,85,0.25)]" viewBox="0 0 120 120" fill="none">
+                    <rect x="20" y="45" width="80" height="55" rx="8" fill="#181512" stroke="${product.accentColor}" stroke-width="2.5"/>
+                    <rect x="16" y="32" width="88" height="15" rx="4" fill="#26211A" stroke="${product.accentColor}" stroke-width="2.5"/>
+                    <rect x="54" y="32" width="12" height="68" fill="${product.accentColor}"/>
+                    <path d="M60 32C48 16 32 22 42 32H60ZM60 32C72 16 88 22 78 32H60Z" stroke="${product.accentColor}" stroke-width="2.5" fill="#0D0C0A"/>
+                </svg>`;
+            }
+            if (product.category === 'oriental' && product.id === 5) {
+                return `
+                <svg class="w-28 h-28 mx-auto drop-shadow-[0_8px_20px_rgba(198,163,85,0.25)]" viewBox="0 0 120 120" fill="none">
+                    <path d="M30 85L42 45L65 35L90 52L82 88L52 94L30 85Z" fill="#2A1E14" stroke="${product.accentColor}" stroke-width="2.5"/>
+                    <path d="M45 55L65 48L76 62L62 78L45 55Z" fill="#16100B" stroke="${product.accentColor}" stroke-width="1.5"/>
+                    <path d="M52 24C52 18 58 16 58 10M66 26C66 20 72 18 72 12" stroke="${product.accentColor}" stroke-width="2" stroke-linecap="round"/>
+                </svg>`;
+            }
+            return `
+            <svg class="w-28 h-28 mx-auto drop-shadow-[0_8px_20px_rgba(198,163,85,0.25)]" viewBox="0 0 120 120" fill="none">
+                <rect x="48" y="14" width="24" height="14" rx="3" fill="${product.accentColor}"/>
+                <rect x="52" y="28" width="16" height="6" fill="#9A7B36"/>
+                <rect x="32" y="34" width="56" height="72" rx="12" fill="#161411" stroke="${product.accentColor}" stroke-width="2.5"/>
+                <rect x="42" y="46" width="36" height="48" rx="5" fill="#0D0C0A" stroke="${product.accentColor}" stroke-width="1.2"/>
+                <text x="60" y="68" text-anchor="middle" fill="${product.accentColor}" font-family="Amiri, serif" font-size="14" font-weight="bold">هريره</text>
+                <text x="60" y="82" text-anchor="middle" fill="#EAE2D3" font-family="Tajawal, sans-serif" font-size="7">${product.size}</text>
+            </svg>`;
+        }
+
+        // عرض المنتجات في الشبكة
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            const noResults = document.getElementById('noResults');
+
+            const filtered = products.filter(p => {
+                const matchesCategory = activeCategory === 'all' || p.category === activeCategory;
+                const matchesSearch = p.name.includes(searchQuery) || 
+                                      p.notes.includes(searchQuery) || 
+                                      p.categoryLabel.includes(searchQuery);
+                return matchesCategory && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                noResults.classList.remove('hidden');
+                return;
+            }
+
+            noResults.classList.add('hidden');
+            grid.innerHTML = filtered.map(product => `
+                <article class="perfume-card bg-royal-card border border-royal-gold/20 rounded-2xl p-5 flex flex-col justify-between relative group">
+                    <!-- الشارة والتقييم -->
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-royal-gold/15 text-royal-gold text-[11px] font-bold">${product.badge}</span>
+                        <span class="text-xs font-bold text-royal-sand/80 flex items-center gap-1">
+                            <i class="fa-solid fa-star text-royal-gold"></i> ${product.rating}
+                        </span>
+                    </div>
+
+                    <!-- منطقة الرسم البصري -->
+                    <div onclick="openQuickView(${product.id})" class="my-2 py-5 rounded-xl bg-royal-black/70 border border-royal-gold/10 group-hover:border-royal-gold/30 transition cursor-pointer relative overflow-hidden">
+                        ${getProductIllustration(product)}
+                        <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-royal-card/90 text-[10px] text-royal-sand/80 border border-royal-gold/20">
+                            ${product.categoryLabel}
+                        </span>
+                    </div>
+
+                    <!-- التفاصيل -->
+                    <div class="space-y-2 mt-3 flex-1">
+                        <h3 onclick="openQuickView(${product.id})" class="font-serif text-xl font-bold text-royal-cream hover:text-royal-gold transition cursor-pointer">
+                            ${product.name}
+                        </h3>
+                        <p class="text-xs text-royal-sand/70 line-clamp-2 leading-relaxed">
+                            <strong class="text-royal-goldLight/90">المكونات:</strong> ${product.notes}
+                        </p>
+                    </div>
+
+                    <!-- السعر والأزرار -->
+                    <div class="pt-4 mt-4 border-t border-royal-gold/15 flex items-center justify-between gap-2">
+                        <div>
+                            ${product.oldPrice ? `<span class="text-xs text-royal-sand/45 line-through block">${product.oldPrice} ر.س</span>` : ''}
+                            <span class="text-lg font-extrabold text-royal-gold">${product.price} ر.س</span>
+                        </div>
+
+                        <div class="flex items-center gap-2">
+                            <button onclick="openQuickView(${product.id})" title="عرض سريع" class="p-2.5 rounded-xl bg-royal-black border border-royal-gold/25 text-royal-sand hover:text-royal-gold hover:border-royal-gold transition cursor-pointer">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                            <button onclick="addToCart(${product.id})" class="px-4 py-2.5 rounded-xl bg-gold-gradient text-royal-black font-bold text-xs sm:text-sm hover:opacity-90 transition cursor-pointer flex items-center gap-1.5 shadow">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>أضف للسلة</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // تصفية التصنيفات
+        function filterProducts(category) {
+            activeCategory = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.className = "filter-btn active px-5 py-2.5 rounded-xl text-sm font-bold bg-gold-gradient text-royal-black shadow transition cursor-pointer";
+                } else {
+                    btn.className = "filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-royal-card text-royal-cream border border-royal-gold/25 hover:border-royal-gold transition cursor-pointer";
+                }
+            });
+            renderProducts();
+        }
+
+        // البحث الفوري
+        function handleSearch(value) {
+            searchQuery = value.trim();
+            renderProducts();
+        }
+
+        function resetFilters() {
+            searchQuery = '';
+            document.getElementById('searchInput').value = '';
+            filterProducts('all');
+        }
+
+        // نافذة العرض السريع (Quick View)
+        function openQuickView(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            const content = document.getElementById('quickViewContent');
+            content.innerHTML = `
+                <div class="text-center space-y-4">
+                    <span class="inline-block px-3 py-1 rounded-full bg-royal-gold/15 text-royal-gold text-xs font-bold">${product.categoryLabel} • ${product.size}</span>
+                    <div class="py-6 rounded-2xl bg-royal-black border border-royal-gold/20">
+                        ${getProductIllustration(product)}
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-royal-cream">${product.name}</h3>
+                    <p class="text-sm text-royal-sand/80 leading-relaxed">${product.description}</p>
+                    <div class="p-3 rounded-xl bg-royal-black/60 border border-royal-gold/15 text-xs text-royal-goldLight">
+                        <strong>النوتات العطرية:</strong> ${product.notes}
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-royal-gold/20">
+                        <div class="text-right">
+                            ${product.oldPrice ? `<span class="text-xs text-royal-sand/50 line-through block">${product.oldPrice} ر.س</span>` : ''}
+                            <span class="text-2xl font-extrabold text-royal-gold">${product.price} ر.س</span>
+                        </div>
+                        <button onclick="addToCart(${product.id}); closeQuickView();" class="px-6 py-3 rounded-xl bg-gold-gradient text-royal-black font-extrabold text-sm hover:opacity-95 transition cursor-pointer flex items-center gap-2">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>أضف إلى السلة</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById('quickViewModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quickViewModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // أداة تصميم باقة الهدية المخصصة (Custom Gift Builder)
+        function updateGiftBuilder() {
+            const boxRadio = document.querySelector('input[name="boxType"]:checked');
+            const perfumeSelect = document.getElementById('giftPerfumeSelect');
+            const addonSelect = document.getElementById('giftAddonSelect');
+            const messageInput = document.getElementById('giftMessageInput').value.trim();
+
+            const boxName = boxRadio.value;
+            const boxPrice = Number(boxRadio.dataset.price);
+
+            const perfumeOption = perfumeSelect.options[perfumeSelect.selectedIndex];
+            const perfumeName = perfumeOption.value;
+            const perfumePrice = Number(perfumeOption.dataset.price);
+
+            const addonOption = addonSelect.options[addonSelect.selectedIndex];
+            const addonName = addonOption.value;
+            const addonPrice = Number(addonOption.dataset.price);
+
+            const total = boxPrice + perfumePrice + addonPrice;
+
+            document.getElementById('summaryBox').textContent = boxName;
+            document.getElementById('summaryPerfume').textContent = perfumeName;
+            document.getElementById('summaryAddon').textContent = addonName;
+            document.getElementById('giftTotalPrice').textContent = `${total} ر.س`;
+
+            const previewCard = document.getElementById('previewCardText');
+            previewCard.textContent = messageInput ? `"${messageInput}"` : '"هدية خاصة من القلب إلى من يستحق الأجمل"';
+        }
+
+        function addCustomGiftToCart() {
+            const boxRadio = document.querySelector('input[name="boxType"]:checked');
+            const perfumeSelect = document.getElementById('giftPerfumeSelect');
+            const addonSelect = document.getElementById('giftAddonSelect');
+            const messageInput = document.getElementById('giftMessageInput').value.trim();
+
+            const boxName = boxRadio.value;
+            const boxPrice = Number(boxRadio.dataset.price);
+            const perfumeOption = perfumeSelect.options[perfumeSelect.selectedIndex];
+            const addonOption = addonSelect.options[addonSelect.selectedIndex];
+
+            const total = boxPrice + Number(perfumeOption.dataset.price) + Number(addonOption.dataset.price);
+            const customId = 'gift_' + Date.now();
+
+            cart.push({
+                id: customId,
+                name: `باقة هدية مخصصة (${boxName})`,
+                details: `${perfumeOption.value} + ${addonOption.value}${messageInput ? ` | الإهداء: "${messageInput}"` : ''}`,
+                price: total,
+                qty: 1,
+                isCustom: true
+            });
+
+            saveAndRenderCart();
+            showToast('تمت إضافة باقة هديتك المخصصة إلى السلة!');
+            toggleCart(true);
+        }
+
+        // إدارة سلة التسوق
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    details: product.size,
+                    price: product.price,
+                    qty: 1,
+                    isCustom: false
+                });
+            }
+
+            saveAndRenderCart();
+            showToast(`تمت إضافة "${product.name}" إلى السلة`);
+        }
+
+        function updateQuantity(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            saveAndRenderCart();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            saveAndRenderCart();
+        }
+
+        function saveAndRenderCart() {
+            localStorage.setItem('hurairah_cart', JSON.stringify(cart));
+            renderCart();
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cartItemsContainer');
+            const badge = document.getElementById('cartBadge');
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            badge.textContent = totalItems;
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-16 space-y-3">
+                        <div class="w-16 h-16 rounded-full bg-royal-card border border-royal-gold/20 flex items-center justify-center mx-auto text-royal-gold/50 text-2xl">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <p class="font-bold text-royal-cream">سلة التسوق فارغة حالياً</p>
+                        <p class="text-xs text-royal-sand/60">تصفح تشكيلتنا العطرية أو صمّم باقة هديتك الآن</p>
+                    </div>
+                `;
+                document.getElementById('cartSubtotal').textContent = '0 ر.س';
+                document.getElementById('cartShipping').textContent = '0 ر.س';
+                document.getElementById('cartTotal').textContent = '0 ر.س';
+                document.getElementById('discountRow').classList.add('hidden');
+                return;
+            }
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="bg-royal-card border border-royal-gold/20 rounded-2xl p-4 flex items-start justify-between gap-3">
+                    <div class="space-y-1 flex-1">
+                        <h4 class="font-bold text-sm text-royal-cream">${item.name}</h4>
+                        <p class="text-[11px] text-royal-sand/65 leading-relaxed">${item.details}</p>
+                        <p class="text-sm font-extrabold text-royal-gold pt-1">${item.price * item.qty} ر.س</p>
+                    </div>
+
+                    <div class="flex flex-col items-end gap-2">
+                        <button onclick="removeFromCart(${idx})" class="text-royal-sand/40 hover:text-red-400 text-xs transition cursor-pointer" title="حذف">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                        <div class="flex items-center gap-2 bg-royal-black rounded-lg border border-royal-gold/20 px-2 py-1">
+                            <button onclick="updateQuantity(${idx}, 1)" class="text-royal-gold hover:text-royal-goldLight text-xs font-bold px-1 cursor-pointer">+</button>
+                            <span class="text-xs font-bold text-royal-cream min-w-[16px] text-center">${item.qty}</span>
+                            <button onclick="updateQuantity(${idx}, -1)" class="text-royal-gold hover:text-royal-goldLight text-xs font-bold px-1 cursor-pointer">-</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // حساب المبالغ
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const discountAmount = discountApplied ? Math.round(subtotal * 0.15) : 0;
+            const shipping = subtotal >= 350 ? 0 : 20;
+            const finalTotal = subtotal - discountAmount + shipping;
+
+            document.getElementById('cartSubtotal').textContent = `${subtotal} ر.س`;
+            
+            const discountRow = document.getElementById('discountRow');
+            if (discountApplied) {
+                discountRow.classList.remove('hidden');
+                discountRow.classList.add('flex');
+                document.getElementById('cartDiscount').textContent = `- ${discountAmount} ر.س`;
+            } else {
+                discountRow.classList.add('hidden');
+                discountRow.classList.remove('flex');
+            }
+
+            document.getElementById('cartShipping').textContent = shipping === 0 ? 'مجاني (طلب فوق 350 ر.س)' : `${shipping} ر.س`;
+            document.getElementById('cartTotal').textContent = `${finalTotal} ر.س`;
+        }
+
+        // كود الخصم
+        function applyPromoCode() {
+            const input = document.getElementById('promoInput').value.trim().toUpperCase();
+            const feedback = document.getElementById('promoFeedback');
+            feedback.classList.remove('hidden');
+
+            if (input === 'KHARJ15') {
+                discountApplied = true;
+                feedback.textContent = '✓ تم تفعيل كود الخصم KHARJ15 بنجاح (خصم 15%)';
+                feedback.className = 'text-xs text-emerald-400 font-bold';
+                renderCart();
+            } else {
+                discountApplied = false;
+                feedback.textContent = 'كود الخصم غير صحيح، جرّب KHARJ15';
+                feedback.className = 'text-xs text-red-400';
+                renderCart();
+            }
+        }
+
+        // نسخ كود الخصم للحافظة
+        function copyPromoCode() {
+            const tempInput = document.createElement('input');
+            tempInput.value = 'KHARJ15';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('تم نسخ كود الخصم KHARJ15 بنجاح!');
+        }
+
+        // إتمام الطلب عبر واتساب برقم المتجر الفعلي 0565934676
+        function checkoutViaWhatsApp() {
+            if (cart.length === 0) {
+                showToast('السلة فارغة! أضف منتجاتك أولاً');
+                return;
+            }
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const discountAmount = discountApplied ? Math.round(subtotal * 0.15) : 0;
+            const shipping = subtotal >= 350 ? 0 : 20;
+            const finalTotal = subtotal - discountAmount + shipping;
+
+            let message = `السلام عليكم متجر *هريره للعطور والهدايا* 🌟\nأرغب بإتمام الطلب التالي من الموقع:\n\n`;
+            cart.forEach((item, index) => {
+                message += `${index + 1}. *${item.name}* (الكمية: ${item.qty}) — ${item.price * item.qty} ر.س\n   _${item.details}_\n`;
+            });
+
+            message += `\n------------------------\n`;
+            message += `المجموع الفرعي: ${subtotal} ر.س\n`;
+            if (discountApplied) {
+                message += `الخصم (KHARJ15): -${discountAmount} ر.س\n`;
+            }
+            message += `التوصيل داخل الخرج: ${shipping === 0 ? 'مجاني' : shipping + ' ر.س'}\n`;
+            message += `*الإجمالي النهائي: ${finalTotal} ر.س*\n\n`;
+            message += `الحي / العنوان في الخرج: `;
+
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/966565934676?text=${encodedMessage}`, '_blank');
+        }
+
+        // فتح وإغلاق السلة الجانبية
+        function toggleCart(open) {
+            const drawer = document.getElementById('cartDrawer');
+            const overlay = document.getElementById('cartOverlay');
+            if (open) {
+                overlay.classList.remove('hidden');
+                drawer.classList.remove('-translate-x-full');
+            } else {
+                overlay.classList.add('hidden');
+                drawer.classList.add('-translate-x-full');
+            }
+        }
+
+        // قائمة الجوال
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        // إشعار Toast
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+
+        // التهيئة عند تحميل الصفحة
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            renderCart();
+            updateGiftBuilder();
+        });
+    </script>
+</body>
+</html>
